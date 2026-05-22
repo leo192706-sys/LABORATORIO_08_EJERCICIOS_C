@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEONARDO\\Desktop\\Lab_08_C\\EJERCICIO_03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B844579-6ACC-4AA1-99BE-4D397A383404}|EJERCICIO_03\\EJERCICIO_03.csproj|c:\\users\\leonardo\\desktop\\lab_08_c\\ejercicio_03\\ejercicio_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B844579-6ACC-4AA1-99BE-4D397A383404}|EJERCICIO_03\\EJERCICIO_03.csproj|solutionrelative:ejercicio_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Desktop\\Lab_08_C\\EJERCICIO_03\\EJERCICIO_03\\Program.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_03\\Program.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Desktop\\Lab_08_C\\EJERCICIO_03\\EJERCICIO_03\\Program.cs",
+              "RelativeToolTip": "EJERCICIO_03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:43:42.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
